@@ -28,12 +28,8 @@ Thumbs.db
 *.temp
 *.log
 
-# Project specific
 
 # Documentation locale de développement
-OPTIMIZATIONS_ROADMAP.md
-CRITICAL_FIX_V131_STABILITY.cpp
-ROADMAP.md
 
 # Submodule changes (to avoid automatic commits)
 # Note: This helps with the submodule issue mentioned by user
@@ -41,6 +37,3 @@ examples/.pio/libdeps/*/
 examples/.pio/
 *.piopm
 
-# Fichiers à exclure du suivi Git
-CRITICAL_FIX_DRAINAGE.cpp
-SSH_PERFORMANCE_FIXES.md
